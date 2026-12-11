@@ -417,7 +417,8 @@
         <activity
             android:name=".DiagActivity"
             android:label="@string/diag_title"
-            android:parentActivityName=".MainActivity" />
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.Motonavigace.WithActionBar" />
         <activity
             android:name=".LeanActivity"
             android:label="@string/lean_title"
