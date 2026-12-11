@@ -172,6 +172,11 @@ object Settings {
     fun canUseNetwork(context: Context): Boolean =
         mobileData || context.getSystemService(ConnectivityManager::class.java)?.isActiveNetworkMetered == false
 
+    /** Adresa spárovaného adaptéru ELM327 pro diagnostiku, prázdná = nevybráno. */
+    var diagAdapter: String
+        get() = prefs.getString("diag_adapter", "").orEmpty()
+        set(value) = prefs.edit { putString("diag_adapter", value) }
+
     /** Výrobce motocyklu, prázdný = nevybráno. */
     var manufacturer: String
         get() = prefs.getString("manufacturer", "").orEmpty()

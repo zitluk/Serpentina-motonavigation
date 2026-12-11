@@ -562,6 +562,7 @@ class MainActivity : AppCompatActivity(), LocationListener {
             recording,
             item(R.string.tracks_title) { tracksLauncher.launch(Intent(this, TracksActivity::class.java)) },
             item(R.string.lean_title) { startActivity(Intent(this, LeanActivity::class.java)) },
+            item(R.string.diag_title) { startActivity(Intent(this, DiagActivity::class.java)) },
             item(R.string.import_gpx) { importLauncher.launch(arrayOf("*/*")) },
             item(R.string.offline_data) { openDownloads() },
         )

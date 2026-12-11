@@ -8,6 +8,10 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Diagnostika: spojení se spárovaným adaptérem ELM327, bez hledání zařízení -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
 
     <!-- Od Androidu 11 musí aplikace přiznat, že hledá hlasový modul (převod textu na řeč),
          jinak ho TextToSpeech nenajde a navigace mlčí -->
@@ -410,6 +414,10 @@
             android:parentActivityName=".TracksActivity"
             android:theme="@style/Theme.Motonavigace.WithActionBar" />
 
+        <activity
+            android:name=".DiagActivity"
+            android:label="@string/diag_title"
+            android:parentActivityName=".MainActivity" />
         <activity
             android:name=".LeanActivity"
             android:label="@string/lean_title"
