@@ -125,7 +125,19 @@ class SettingsActivity : AppCompatActivity() {
             val labels = listOf(getString(R.string.manufacturer_none)) + names.drop(1)
             choose(R.string.settings_manufacturer, labels, names.indexOf(Settings.manufacturer)) {
                 Settings.manufacturer = names[it]
+                // Model jiného výrobce neplatí
+                if (Settings.bikeModel !in Settings.DIAG_MODELS[Settings.manufacturer].orEmpty()) Settings.bikeModel = ""
                 changeIcon()
+                refresh()
+            }
+        }
+        b.model.title.setText(R.string.settings_model)
+        b.model.root.setOnClickListener {
+            // Poslední položka „Jiný model“ = bez diagnostiky
+            val models = Settings.DIAG_MODELS[Settings.manufacturer].orEmpty() + ""
+            val labels = models.map { it.ifEmpty { getString(R.string.model_other) } }
+            choose(R.string.settings_model, labels, models.indexOf(Settings.bikeModel)) {
+                Settings.bikeModel = models[it]
                 refresh()
             }
         }
@@ -236,6 +248,9 @@ class SettingsActivity : AppCompatActivity() {
             row.preview.visibility = android.view.View.VISIBLE
         }
         b.manufacturer.summary.text = Settings.manufacturer.ifEmpty { getString(R.string.manufacturer_none) }
+        // Volba modelu jen u výrobce, který má modely s diagnostikou
+        b.model.root.visibility = if (Settings.DIAG_MODELS.containsKey(Settings.manufacturer)) View.VISIBLE else View.GONE
+        b.model.summary.text = Settings.bikeModel.ifEmpty { getString(R.string.model_other) }
         b.theme.summary.setText(Settings.theme.label)
         b.nightMap.summary.setText(Settings.nightMap.label)
         val road = Settings.roadType

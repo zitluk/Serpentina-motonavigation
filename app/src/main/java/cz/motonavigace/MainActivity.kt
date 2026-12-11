@@ -562,10 +562,14 @@ class MainActivity : AppCompatActivity(), LocationListener {
             recording,
             item(R.string.tracks_title) { tracksLauncher.launch(Intent(this, TracksActivity::class.java)) },
             item(R.string.lean_title) { startActivity(Intent(this, LeanActivity::class.java)) },
-            item(R.string.diag_title) { startActivity(Intent(this, DiagActivity::class.java)) },
             item(R.string.import_gpx) { importLauncher.launch(arrayOf("*/*")) },
             item(R.string.offline_data) { openDownloads() },
         )
+        // Diagnostika jen pro model, který ji umí (Nastavení → Model)
+        if (Settings.hasDiagnostics) {
+            items.add(items.indexOfFirst { it.title == getString(R.string.import_gpx) },
+                item(R.string.diag_title) { startActivity(Intent(this, DiagActivity::class.java)) })
+        }
         if (start != null || end != null) items += item(R.string.clear_route) { clearRoute() }
         if (shownTrack != null) items += item(R.string.track_hide) { hideTrack() }
         items += item(R.string.settings_title) { startActivity(Intent(this, SettingsActivity::class.java)) }

@@ -123,7 +123,7 @@
     <string name="lean_calibrated">The current position is now 0°</string>
     <string name="lean_hint">Mount the phone upright on the handlebars. Before riding, hold the bike upright and tap Calibrate. Maximums are recorded only while riding (above 11 km/h). Acceleration is in g. Maximums last until you close this screen – recorded rides keep theirs in Saved rides.</string>
     <string name="lean_no_gyro">This phone has no gyroscope – lean in corners will only be approximate.</string>
-    <string name="diag_title">Caponord diagnostics</string>
+    <string name="diag_title">Diagnostics</string>
     <string name="diag_adapter">Choose ELM327 adapter</string>
     <string name="diag_pick_adapter">Paired ELM327 adapter</string>
     <string name="diag_no_paired">No paired device. Pair the ELM327 adapter in Bluetooth settings (PIN is usually 1234 or 0000).</string>
@@ -134,7 +134,7 @@
     <string name="diag_connected">Connected – %1$s</string>
     <string name="diag_failed">Connection failed (%1$s). Retrying…</string>
     <string name="diag_locked">The ECU refused to unlock (%1$s). Next try in 15 s.</string>
-    <string name="diag_hint">Read-only – nothing is written to or cleared in the ECU. For the Aprilia ETV1000 Caponord: ELM327 v1.5 adapter (not v2.1) with an Aprilia 6-pin to OBD2 cable, ignition on. Values marked * are not verified.</string>
+    <string name="diag_hint">Read-only – nothing is written to or cleared in the ECU. For the Aprilia ETV1000 Caponord and RST1000 Futura: ELM327 v1.5 adapter (not v2.1) with an Aprilia 6-pin to OBD2 cable, ignition on. Values marked * are not verified.</string>
     <string name="diag_rpm">Engine speed</string>
     <string name="diag_throttle">Throttle *</string>
     <string name="diag_load">Load</string>
@@ -303,6 +303,8 @@
     <string name="zoom_out">Zoom out</string>
     <string name="settings_manufacturer">Manufacturer</string>
     <string name="manufacturer_none">Not selected</string>
+    <string name="settings_model">Model</string>
+    <string name="model_other">Other model</string>
     <string name="icon_changed">The app icon is now %1$s. The home screen may take a moment to update.</string>
     <string name="settings_marker">Map icon</string>
     <string name="marker_shape">Icon shape</string>

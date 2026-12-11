@@ -126,7 +126,7 @@
     <string name="lean_calibrated">Současná poloha je teď 0°</string>
     <string name="lean_hint">Telefon upevni na řídítka na výšku. Před jízdou postav motocykl rovně a klepni na Kalibrovat. Maxima se zaznamenávají jen za jízdy (nad 11 km/h). Zrychlení je v násobcích g. Maxima platí do zavření obrazovky – zaznamenané jízdy je mají uložené v Uložených jízdách.</string>
     <string name="lean_no_gyro">Telefon nemá gyroskop – náklon v zatáčce bude jen přibližný.</string>
-    <string name="diag_title">Diagnostika Caponord</string>
+    <string name="diag_title">Diagnostika</string>
     <string name="diag_adapter">Vybrat adaptér ELM327</string>
     <string name="diag_pick_adapter">Spárovaný adaptér ELM327</string>
     <string name="diag_no_paired">Žádné spárované zařízení. Spáruj adaptér ELM327 v nastavení Bluetooth (PIN bývá 1234 nebo 0000).</string>
@@ -137,7 +137,7 @@
     <string name="diag_connected">Připojeno – %1$s</string>
     <string name="diag_failed">Spojení selhalo (%1$s). Zkusím to znovu…</string>
     <string name="diag_locked">Jednotka odmítla odemčení (%1$s). Další pokus za 15 s.</string>
-    <string name="diag_hint">Jen čtení dat – do řídicí jednotky se nic nezapisuje ani nemaže. Pro Aprilia ETV1000 Caponord: adaptér ELM327 v1.5 (ne v2.1) s redukcí Aprilia 6pin na OBD2, zapnuté zapalování. Hodnoty označené * nejsou ověřené.</string>
+    <string name="diag_hint">Jen čtení dat – do řídicí jednotky se nic nezapisuje ani nemaže. Pro Aprilia ETV1000 Caponord a RST1000 Futura: adaptér ELM327 v1.5 (ne v2.1) s redukcí Aprilia 6pin na OBD2, zapnuté zapalování. Hodnoty označené * nejsou ověřené.</string>
     <string name="diag_rpm">Otáčky</string>
     <string name="diag_throttle">Plyn *</string>
     <string name="diag_load">Zátěž</string>
@@ -306,6 +306,8 @@
     <string name="zoom_out">Oddálit</string>
     <string name="settings_manufacturer">Výrobce</string>
     <string name="manufacturer_none">Nevybráno</string>
+    <string name="settings_model">Model</string>
+    <string name="model_other">Jiný model</string>
     <string name="icon_changed">Ikona aplikace je teď %1$s. Na ploše se může projevit až za chvíli.</string>
     <string name="settings_marker">Ikona na mapě</string>
     <string name="marker_shape">Tvar ikony</string>

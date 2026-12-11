@@ -38,7 +38,7 @@ Odkaz otevři v telefonu, stažený soubor spusť a povol instalaci z prohlíže
 - **Poloha motorky** – po ukončení navigace si aplikace pamatuje, kde motorka stojí; při dalším spuštění dál než 20 m od ní nabídne navigaci k motorce (na mapě se pak ukazuje chodec)
 - **Záznam jízdy** do GPX (i se zhasnutou obrazovkou) se statistikami: vzdálenost, čas, průměrná a max. rychlost, stoupání. Když se rozjedeš bez navigace, aplikace se velkou nabídkou zeptá, jestli jízdu zaznamenat (nebo zaznamenávat vždy po rozjezdu)
 - **Náklon motocyklu** – ukazatel náklonu, maximální náklon vlevo/vpravo, rychlost, zrychlení a brzdění v g (maxima platí do zavření obrazovky); záznam jízdy si je ukládá ke každé jízdě; při každé navigaci se měří automaticky a po jejím ukončení aplikace nabídne souhrn jízdy (vzdálenost, čas, průměrná a max. rychlost, max. náklon, zrychlení a brzdění)
-- **Diagnostika Aprilia ETV1000 Caponord** (pokusná) – přes adaptér ELM327 v1.5 na Bluetooth s redukcí Aprilia 6pin čte živé hodnoty z řídicí jednotky (otáčky, plyn, zátěž, předstih, teploty, baterie, lambda sonda, neutrál, stojan, ventilátor) a zkouší přečíst chybové kódy. Jen čtení – do jednotky nic nezapisuje ani nemaže
+- **Diagnostika** (pokusná) pro Aprilia ETV1000 Caponord a RST1000 Futura – v Nastavení zvol výrobce Aprilia a model, v menu ☰ pak přibude Diagnostika. Přes adaptér ELM327 v1.5 na Bluetooth s redukcí Aprilia 6pin čte živé hodnoty z řídicí jednotky (otáčky, plyn, zátěž, předstih, teploty, baterie, lambda sonda, neutrál, stojan, ventilátor) a zkouší přečíst chybové kódy. Jen čtení – do jednotky nic nezapisuje ani nemaže
 - **GPX** – import, zobrazení, navigace po stopě, sdílení
 - **Ovládání v rukavicích** – velká tlačítka v celé aplikaci, menu a volby přes celou šířku displeje; nabídky přes celou obrazovku mají u názvu šipku zpět
 - **Ikona polohy** – šipka nebo silueta motocyklu (sportovní, cestovní, naked, enduro, chopper, skútr) v 8 barvách, natočená po směru jízdy
@@ -73,7 +73,7 @@ Odkaz otevři v telefonu, stažený soubor spusť a povol instalaci z prohlíže
 - Trasa k zaparkované motorce se plánuje jako pro motorku (jednosměrky, bez pěších zón).
 - Zatím bez stínování reliéfu a oblíbených míst.
 - Náklon předpokládá telefon na řídítkách na výšku, vyrovnaný kalibrací.
-- Diagnostika zatím jen pro Aprilia ETV1000 Caponord a na motorce ještě neověřená; chybové kódy se čtou pokusnými dotazy, protože příkaz jednotky není známý.
+- Diagnostika zatím jen pro Aprilia ETV1000 Caponord a RST1000 Futura a na motorce ještě neověřená; chybové kódy se čtou pokusnými dotazy, protože příkaz jednotky není známý.
 - Radary pocházejí z OpenStreetMap – některé mohou chybět, mobilní měření v datech není.
 
 ## Data a licence

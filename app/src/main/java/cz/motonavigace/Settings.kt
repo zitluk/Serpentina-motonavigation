@@ -177,6 +177,21 @@ object Settings {
         get() = prefs.getString("diag_adapter", "").orEmpty()
         set(value) = prefs.edit { putString("diag_adapter", value) }
 
+    /** Model motocyklu z [DIAG_MODELS], prázdný = jiný model (bez diagnostiky). */
+    var bikeModel: String
+        get() = prefs.getString("bike_model", "").orEmpty()
+        set(value) = prefs.edit { putString("bike_model", value) }
+
+    /**
+     * Modely, pro které aplikace umí diagnostiku: řídicí jednotka Sagem MC1000 s redukcí
+     * Aprilia 6pin (TuneECU je vede společně). Jiné modely volbu Model v Nastavení nemají.
+     */
+    val DIAG_MODELS = mapOf("Aprilia" to listOf("ETV1000 Caponord", "RST1000 Futura"))
+
+    /** Zvolený model umí diagnostiku – jen tehdy je v menu položka Diagnostika. */
+    val hasDiagnostics: Boolean
+        get() = bikeModel in DIAG_MODELS[manufacturer].orEmpty()
+
     /** Výrobce motocyklu, prázdný = nevybráno. */
     var manufacturer: String
         get() = prefs.getString("manufacturer", "").orEmpty()
