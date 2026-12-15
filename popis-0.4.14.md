@@ -1,0 +1,2 @@
+- Přejmenována stránka "Motorka" na "Servisní intervaly".
+- Opraveno: servisní položky mají pevné pořadí, úprava položky ho už nemění.
