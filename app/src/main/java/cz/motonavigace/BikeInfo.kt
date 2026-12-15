@@ -102,10 +102,14 @@ object BikeInfo {
         Maintenance.Item(key = "battery", intervalMonths = 12),
     )
 
+    /** Pořadí vestavěných klíčů v [BUILTIN]; vlastní položky (key == null) jdou vždy za ně. */
+    private val builtinOrder = BUILTIN.mapIndexedNotNull { i, item -> item.key?.let { it to i } }.toMap()
+
     fun loadItems(): List<Maintenance.Item> {
         val saved = loadSavedItems()
         val savedKeys = saved.mapNotNull { it.key }.toSet()
-        return saved + BUILTIN.filter { it.key !in savedKeys }
+        val merged = saved + BUILTIN.filter { it.key !in savedKeys }
+        return merged.sortedBy { builtinOrder[it.key] ?: Int.MAX_VALUE }
     }
 
     fun saveItems(items: List<Maintenance.Item>) {
