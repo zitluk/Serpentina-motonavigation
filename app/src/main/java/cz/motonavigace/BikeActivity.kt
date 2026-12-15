@@ -199,8 +199,15 @@ class BikeActivity : AppCompatActivity() {
             },
             GloveMenu.Item(getString(R.string.bike_item_edit_last)) { editLastService(item) },
             GloveMenu.Item(getString(R.string.bike_item_edit_interval)) { editInterval(item) },
-            if (item.key == null) GloveMenu.Item(getString(R.string.delete)) { deleteItem(item) } else null,
+            if (item.key != null) GloveMenu.Item(getString(R.string.bike_item_reset)) { resetItem(item) }
+            else GloveMenu.Item(getString(R.string.delete)) { deleteItem(item) },
         ))
+    }
+
+    /** Vrátí vestavěnou položku na výchozí interval a smaže poslední servis – ne u vlastních položek. */
+    private fun resetItem(item: Maintenance.Item) {
+        BikeInfo.saveItems(items.filterNot { it.key == item.key })
+        refresh()
     }
 
     private fun editLastService(item: Maintenance.Item) {

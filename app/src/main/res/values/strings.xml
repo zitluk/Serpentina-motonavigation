@@ -155,6 +155,7 @@
     <string name="bike_item_service_now">Servis proveden teď (%1$d km)</string>
     <string name="bike_item_edit_last">Upravit poslední servis</string>
     <string name="bike_item_edit_interval">Upravit interval</string>
+    <string name="bike_item_reset">Obnovit výchozí</string>
     <string name="bike_item_last_km_hint">Km při posledním servisu</string>
     <string name="bike_item_last_date_hint">Datum posledního servisu</string>
     <string name="bike_item_interval_km_hint">Interval (km)</string>
