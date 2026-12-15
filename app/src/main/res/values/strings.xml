@@ -126,7 +126,7 @@
     <string name="lean_calibrated">Současná poloha je teď 0°</string>
     <string name="lean_hint">Telefon upevni na řídítka na výšku. Před jízdou postav motocykl rovně a klepni na Kalibrovat. Maxima se zaznamenávají jen za jízdy (nad 11 km/h). Zrychlení je v násobcích g. Maxima platí do zavření obrazovky – zaznamenané jízdy je mají uložené v Uložených jízdách.</string>
     <string name="lean_no_gyro">Telefon nemá gyroskop – náklon v zatáčce bude jen přibližný.</string>
-    <string name="bike_screen_title">Motorka</string>
+    <string name="bike_screen_title">Servisní intervaly</string>
     <string name="bike_info_title">Informace o motorce</string>
     <string name="bike_info_empty">Zatím nic nevyplněno</string>
     <string name="bike_edit">Upravit</string>

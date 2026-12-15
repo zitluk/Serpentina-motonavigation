@@ -123,7 +123,7 @@
     <string name="lean_calibrated">The current position is now 0°</string>
     <string name="lean_hint">Mount the phone upright on the handlebars. Before riding, hold the bike upright and tap Calibrate. Maximums are recorded only while riding (above 11 km/h). Acceleration is in g. Maximums last until you close this screen – recorded rides keep theirs in Saved rides.</string>
     <string name="lean_no_gyro">This phone has no gyroscope – lean in corners will only be approximate.</string>
-    <string name="bike_screen_title">Motorcycle</string>
+    <string name="bike_screen_title">Service intervals</string>
     <string name="bike_info_title">Motorcycle info</string>
     <string name="bike_info_empty">Nothing filled in yet</string>
     <string name="bike_edit">Edit</string>
