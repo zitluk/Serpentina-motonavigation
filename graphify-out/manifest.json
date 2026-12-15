@@ -6,9 +6,9 @@
     "semantic_hash": "6a3158263bb445fbe5f5fbe2fbeefde3"
   },
   "app/build.gradle.kts": {
-    "mtime": 1797333422.241104,
-    "seen": 1797333446.295734,
-    "ast_hash": "76177409daadc0b2f7efc00f3ad1fdc8",
+    "mtime": 1797347931.5990462,
+    "seen": 1797347943.1257896,
+    "ast_hash": "04e172367ce210293db38848a383ce2d",
     "semantic_hash": ""
   },
   "app/src/main/assets/world.json": {
@@ -708,9 +708,9 @@
     "semantic_hash": ""
   },
   "app/src/main/java/cz/motonavigace/BikeInfo.kt": {
-    "mtime": 1797332031.0791745,
-    "seen": 1797333408.6157477,
-    "ast_hash": "8ef57b4f9483b5c6046467f2454c3bdc",
+    "mtime": 1797344888.4089868,
+    "seen": 1797345291.4904945,
+    "ast_hash": "c7e69286ee2587cbf23dc0a118954d19",
     "semantic_hash": ""
   },
   "app/src/main/java/cz/motonavigace/Maintenance.kt": {
@@ -723,6 +723,12 @@
     "mtime": 1797331558.709514,
     "seen": 1797333408.6158314,
     "ast_hash": "f07d948a03883425dd7e3755d6b3e5a1",
+    "semantic_hash": ""
+  },
+  "popis-0.4.14.md": {
+    "mtime": 1797347934.610518,
+    "seen": 1797347943.1259458,
+    "ast_hash": "0ba2704aef3df929fa650aa2bfcda6b7",
     "semantic_hash": ""
   }
 }

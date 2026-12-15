@@ -1,18 +1,18 @@
 # Graph Report - Serpentina-motonavigation  (2026-12-15)
 
 ## Corpus Check
-- 80 files · ~51,879 words
+- 81 files · ~51,939 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 77 file(s) not represented in the graph (top: .xml 70, (none) 2, .properties 2)
-- WARNING: 77 of 198 files seen (39%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 77 of 199 files seen (39%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 1445 nodes · 3155 edges · 74 communities (40 shown, 34 thin omitted)
+- 1446 nodes · 3155 edges · 75 communities (40 shown, 35 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 139 edges (avg confidence: 0.85)
 - Token cost: 400,125 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d982a4e6`
+- Built from commit: `79b507c7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -109,7 +109,7 @@
 - **Offline data stack (maps, POI, routing data)** — readme_mapsforge, readme_openstreetmap, readme_brouter, readme_map_download [INFERRED 0.85]
 - **Ride data capture (recording, lean angle, GPX, saved rides)** — readme_ride_recording, readme_lean_angle, readme_gpx, readme_saved_rides [INFERRED 0.85]
 
-## Communities (74 total, 34 thin omitted)
+## Communities (75 total, 35 thin omitted)
 
 ### Community 0 - "Generátor 3D motorek (Python)"
 Cohesion: 0.06
@@ -272,15 +272,15 @@ Cohesion: 1.00
 Nodes (3): Donate QR code, QR code, Share QR code
 
 ## Knowledge Gaps
-- **148 isolated node(s):** `Connecting`, `FOOD`, `FUEL`, `PARKING`, `ACCOMMODATION` (+143 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 347 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **34 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **148 isolated node(s):** `Connecting`, `FOOD`, `FUEL`, `PARKING`, `OK` (+143 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 348 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **35 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `MainActivity` connect `MainActivity` to `LatLong`, `MapController`, `Měření náklonu`, `TrackLibrary`, `GloveMenu (UI)`, `Navigátor a hlasové pokyny`, `Stahování map`, `Rozvržení hlavní obrazovky`, `.onResume`, `.onCreate`, `LeanStats`, `Route`, `Bundle`, `SpeedCameras.kt`, `.onConfigurationChanged`, `Intent`?**
-  _High betweenness centrality (0.277) - this node is a cross-community bridge._
+  _High betweenness centrality (0.256) - this node is a cross-community bridge._
 - **Are the 7 inferred relationships involving `CaponordEcu` (e.g. with `.clearingCodesIsStillRefused()` and `.connectsUnlocksAndDecodes()`) actually correct?**
   _`CaponordEcu` has 7 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Connecting`, `FOOD`, `FUEL` to the rest of the system?**
@@ -288,7 +288,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Generátor 3D motorek (Python)` be split into smaller, more focused modules?**
   _Cohesion score 0.05777345017851347 - nodes in this community are weakly interconnected._
 - **Why does `GloveMenu` connect `Funkce v README` to `GloveMenu (UI)`, `.onCreate`?**
-  _High betweenness centrality (0.159) - this node is a cross-community bridge._
+  _High betweenness centrality (0.149) - this node is a cross-community bridge._
 - **Should `Hledání cíle a POI` be split into smaller, more focused modules?**
   _Cohesion score 0.07297726070861978 - nodes in this community are weakly interconnected._
 - **Should `Měření náklonu` be split into smaller, more focused modules?**
