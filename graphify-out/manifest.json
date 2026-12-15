@@ -6,9 +6,9 @@
     "semantic_hash": "6a3158263bb445fbe5f5fbe2fbeefde3"
   },
   "app/build.gradle.kts": {
-    "mtime": 1796998878.649353,
-    "seen": 1796998893.80608,
-    "ast_hash": "b0369c1674da842c8209978c470b38ed",
+    "mtime": 1797333422.241104,
+    "seen": 1797333446.295734,
+    "ast_hash": "76177409daadc0b2f7efc00f3ad1fdc8",
     "semantic_hash": ""
   },
   "app/src/main/assets/world.json": {
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "app/src/main/java/cz/motonavigace/BikeActivity.kt": {
-    "mtime": 1797332741.5452073,
-    "seen": 1797333408.6157453,
-    "ast_hash": "b1d93963cf3f2c97c1200a6994e12305",
+    "mtime": 1797335297.2886362,
+    "seen": 1797335625.2354293,
+    "ast_hash": "939e4546734ae51c6acb269d56488866",
     "semantic_hash": ""
   },
   "app/src/main/java/cz/motonavigace/BikeInfo.kt": {

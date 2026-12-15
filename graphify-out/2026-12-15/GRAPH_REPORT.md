@@ -1,18 +1,18 @@
-# Graph Report - Serpentina-motonavigation  (2026-12-11)
+# Graph Report - Serpentina-motonavigation  (2026-12-15)
 
 ## Corpus Check
-- 76 files · ~49,505 words
+- 80 files · ~51,846 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 76 file(s) not represented in the graph (top: .xml 69, (none) 2, .properties 2)
-- WARNING: 76 of 193 files seen (39%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- Unclassified: 77 file(s) not represented in the graph (top: .xml 70, (none) 2, .properties 2)
+- WARNING: 77 of 198 files seen (39%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 1374 nodes · 2977 edges · 64 communities (38 shown, 26 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 129 edges (avg confidence: 0.85)
+- 1445 nodes · 3150 edges · 66 communities (41 shown, 25 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 139 edges (avg confidence: 0.85)
 - Token cost: 400,125 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `10b894d7`
+- Built from commit: `64d59f91`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,10 +30,12 @@
 - Gesta na mapě
 - Aliasy ikon spouštěče
 - Rozvržení hlavní obrazovky
+- BikeActivity
+- TracksActivity.kt
 - MainActivity
 - Screenshoty: mapa a navigace
 - LeanStats
-- file
+- Route
 - RecordingService.kt
 - SpeedCameras.kt
 - Loga výrobců
@@ -41,22 +43,19 @@
 - Screenshoty: jízda a náklon
 - DiagActivity
 - Síťové a IO operace
-- Noční barvy mapy
+- assertequals
 - Seznam regionů
-- CaponordEcu
 - RoundaboutIcon.kt
-- RoundTrip.kt
+- CaponordEcu
+- LeanGaugeView.kt
+- .forManeuver
+- LaneHint
 - Režimy pohledu mapy
-- Výpočet slunce (den/noc)
 - Výrobci a systémové služby
 - Jazyk a motiv aplikace
 - Úložiště souborů
-- assertequals
 - Fulltextový index hledání
-- Kontrola nové verze (testy)
-- .loadTheme
 - Typy cest
-- Noční téma renderu
 - Inicializace nastavení
 - Režim noční mapy
 - Skript vydání
@@ -76,13 +75,13 @@
 1. `MainActivity` - 115 edges
 2. `MapController` - 58 edges
 3. `CaponordEcu` - 29 edges
-4. `SettingsActivity` - 24 edges
+4. `BikeActivity` - 25 edges
 5. `StartActivity` - 24 edges
-6. `Route` - 23 edges
-7. `LeanMeter` - 23 edges
-8. `RecordingService` - 21 edges
-9. `TrackLibrary` - 21 edges
-10. `Region` - 21 edges
+6. `SettingsActivity` - 24 edges
+7. `Route` - 23 edges
+8. `LeanMeter` - 23 edges
+9. `RecordingService` - 21 edges
+10. `TrackLibrary` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Ovládání v rukavicích` --references--> `GloveMenu`  [INFERRED]
@@ -105,55 +104,63 @@
 - **Offline data stack (maps, POI, routing data)** — readme_mapsforge, readme_openstreetmap, readme_brouter, readme_map_download [INFERRED 0.85]
 - **Ride data capture (recording, lean angle, GPX, saved rides)** — readme_ride_recording, readme_lean_angle, readme_gpx, readme_saved_rides [INFERRED 0.85]
 
-## Communities (64 total, 26 thin omitted)
+## Communities (66 total, 25 thin omitted)
 
 ### Community 0 - "Generátor 3D motorek (Python)"
 Cohesion: 0.06
 Nodes (33): adventure(), box(), cruiser(), curved_shield(), cylinder(), ellipsoid(), fender(), grid() (+25 more)
 
 ### Community 1 - "Hledání cíle a POI"
-Cohesion: 0.07
-Nodes (8): DestinationHistory, Entry, Place, PoiSearch, SearchActivity, Adapter, Holder, PoiSearchTest
+Cohesion: 0.06
+Nodes (12): DestinationHistory, Entry, Place, PoiCategory, FOOD, FUEL, PARKING, PoiSearch (+4 more)
 
 ### Community 2 - "Měření náklonu"
 Cohesion: 0.07
 Nodes (4): LeanActivity, LeanMeter, LeanSensors, LeanMeterTest
 
 ### Community 3 - "TrackLibrary"
-Cohesion: 0.09
-Nodes (6): TrackDetailActivity, TrackLibrary, Entry, TracksActivity, Adapter, Holder
+Cohesion: 0.18
+Nodes (3): TrackDetailActivity, TrackLibrary, Entry
 
 ### Community 4 - "Nastavení a aktualizace"
 Cohesion: 0.07
 Nodes (4): Feedback, NavVoice, SettingsActivity, UpdateCheck
 
 ### Community 5 - "Navigátor a hlasové pokyny"
-Cohesion: 0.11
-Nodes (9): LaneHint, Side, ANY, LEFT, RIGHT, Navigator, NavState, Maneuver (+1 more)
+Cohesion: 0.23
+Nodes (3): Navigator, NavState, Maneuver
 
 ### Community 6 - "Ikony značek na mapě"
-Cohesion: 0.05
-Nodes (33): body(), dark(), glass(), Layer, limb(), line(), MarkerIcons, MarkerShape (+25 more)
+Cohesion: 0.06
+Nodes (32): body(), dark(), glass(), Layer, limb(), line(), MarkerIcons, MarkerShape (+24 more)
 
 ### Community 7 - "Stahování map"
 Cohesion: 0.09
-Nodes (10): Downloads, Job, Progress, DownloadsActivity, Row, Header, Item, Catalog (+2 more)
+Nodes (9): Downloads, Job, Progress, DownloadsActivity, Row, Header, Item, Catalog (+1 more)
 
 ### Community 8 - "RoutePlanner.kt"
-Cohesion: 0.08
-Nodes (11): TrackAccess, Hint, RouteOptions, RoutePlanner, RouteType, CURVY, ECO, FASTEST (+3 more)
+Cohesion: 0.06
+Nodes (14): TrackAccess, Hint, RoundTrip, RoundTripPlanner, RouteOptions, RoutePlanner, RouteType, CURVY (+6 more)
 
 ### Community 9 - "Funkce v README"
 Cohesion: 0.07
 Nodes (31): GloveMenu, Item, Loga výrobců, Zástupné ikony (Benelli, Jawa, Moto Guzzi), Wikimedia Commons (zdroj log, public domain), Serpentina-latest.apk (GitHub Releases), Sdílení aplikace QR kódem, Výrobce motocyklu a typ cest (+23 more)
 
+### Community 10 - "Gesta na mapě"
+Cohesion: 0.05
+Nodes (3): LongPressLayer, MotoThemeMenu, NightThemeCallback
+
 ### Community 11 - "Aliasy ikon spouštěče"
 Cohesion: 0.15
 Nodes (22): StartActivity, StartAprilia, StartBenelli, StartBmw, StartCfmoto, StartDefault, StartDucati, StartHarleyDavidson (+14 more)
 
-### Community 15 - "MainActivity"
-Cohesion: 0.05
-Nodes (4): formatDistance(), formatDuration(), MainActivity, Route
+### Community 13 - "BikeActivity"
+Cohesion: 0.10
+Nodes (3): BikeActivity, BikeInfo, Maintenance
+
+### Community 14 - "TracksActivity.kt"
+Cohesion: 0.14
+Nodes (3): TracksActivity, Adapter, Holder
 
 ### Community 16 - "Screenshoty: mapa a navigace"
 Cohesion: 0.10
@@ -163,9 +170,9 @@ Nodes (22): Red Hamburger Menu Button, Right-side Map Control Buttons (download,
 Cohesion: 0.19
 Nodes (5): LeanStats, RideSummary, RideTracker, LeanStatsFileTest, RideTrackerTest
 
-### Community 18 - "file"
-Cohesion: 0.13
-Nodes (4): PoiCategory, FOOD, FUEL, PARKING
+### Community 18 - "Route"
+Cohesion: 0.17
+Nodes (3): formatDistance(), formatDuration(), Route
 
 ### Community 19 - "RecordingService.kt"
 Cohesion: 0.05
@@ -188,23 +195,27 @@ Cohesion: 0.12
 Nodes (17): Lean angle gauge (semicircle dial), Max left/right lean readout (L 38, P 42), Jizda (ride detail) screen, Ride statistics tile grid, Kalibrovat and Vynulovat buttons, Live lean gauge with current angle readout, Phone mounting and calibration instructions (max recorded above 11 km/h), Naklon motocyklu (live lean) screen (+9 more)
 
 ### Community 24 - "DiagActivity"
-Cohesion: 0.07
+Cohesion: 0.06
 Nodes (18): Pid, ADVANCE, AIR, BATTERY, COOLANT, FAN, LOAD, NEUTRAL (+10 more)
 
-### Community 27 - "Noční barvy mapy"
-Cohesion: 0.20
-Nodes (6): NightColors, Kind, AREA, LINE, TEXT, NightColorsTest
+### Community 27 - "assertequals"
+Cohesion: 0.05
+Nodes (12): NightColors, Kind, AREA, LINE, TEXT, Sun, CatalogTest, MarkerAnchorTest (+4 more)
 
 ### Community 28 - "Seznam regionů"
-Cohesion: 0.22
+Cohesion: 0.15
 Nodes (3): RegionAdapter, HeaderHolder, Holder
 
 ### Community 30 - "CaponordEcu"
-Cohesion: 0.07
-Nodes (17): CaponordEcu, DtcProbe, KWP_BY_STATUS_ALL, KWP_BY_STATUS_STORED, KWP_READ_DTC, KWP_STATUS_OF_DTC, OBD_FREEZE_FRAME, OBD_PENDING (+9 more)
+Cohesion: 0.06
+Nodes (24): CaponordEcu, DtcProbe, KWP_BY_STATUS_ALL, KWP_BY_STATUS_STORED, KWP_READ_DTC, KWP_STATUS_OF_DTC, OBD_FREEZE_FRAME, OBD_PENDING (+16 more)
+
+### Community 37 - "LaneHint"
+Cohesion: 0.29
+Nodes (5): LaneHint, Side, ANY, LEFT, RIGHT
 
 ### Community 38 - "Režimy pohledu mapy"
-Cohesion: 0.33
+Cohesion: 0.25
 Nodes (4): MapViewMode, HEADING_2D, NORTH_UP, PERSPECTIVE_3D
 
 ### Community 41 - "Jazyk a motiv aplikace"
@@ -260,24 +271,24 @@ Cohesion: 1.00
 Nodes (3): Donate QR code, QR code, Share QR code
 
 ## Knowledge Gaps
-- **144 isolated node(s):** `SYSTEM`, `LIGHT`, `DARK`, `AUTO`, `APP_THEME` (+139 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 335 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **26 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **148 isolated node(s):** `UNKNOWN`, `OK`, `SOON`, `OVERDUE`, `Connecting` (+143 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 348 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **25 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `MainActivity` connect `MainActivity` to `MapController`, `GloveMenu (UI)`, `Měření náklonu`, `TrackLibrary`, `Navigátor a hlasové pokyny`, `Stahování map`, `Pauza aktivit`, `Rozvržení hlavní obrazovky`, `.loadTheme`, `LeanStats`, `RecordingService.kt`, `SpeedCameras.kt`, `TrackDetailActivity.kt`?**
-  _High betweenness centrality (0.275) - this node is a cross-community bridge._
+- **Why does `MainActivity` connect `MainActivity` to `MapController`, `LatLong`, `Měření náklonu`, `TrackLibrary`, `GloveMenu (UI)`, `Navigátor a hlasové pokyny`, `Režimy pohledu mapy`, `Stahování map`, `Pauza aktivit`, `Rozvržení hlavní obrazovky`, `.loadTheme`, `LeanStats`, `Route`, `RecordingService.kt`, `SpeedCameras.kt`, `.generateRoundTrip`, `TrackDetailActivity.kt`, `Location`?**
+  _High betweenness centrality (0.266) - this node is a cross-community bridge._
 - **Are the 7 inferred relationships involving `CaponordEcu` (e.g. with `.clearingCodesIsStillRefused()` and `.connectsUnlocksAndDecodes()`) actually correct?**
   _`CaponordEcu` has 7 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `SYSTEM`, `LIGHT`, `DARK` to the rest of the system?**
-  _144 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `UNKNOWN`, `OK`, `SOON` to the rest of the system?**
+  _148 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Generátor 3D motorek (Python)` be split into smaller, more focused modules?**
   _Cohesion score 0.05777345017851347 - nodes in this community are weakly interconnected._
-- **Why does `GloveMenu` connect `Funkce v README` to `GloveMenu (UI)`, `MainActivity`?**
-  _High betweenness centrality (0.129) - this node is a cross-community bridge._
+- **Why does `GloveMenu` connect `Funkce v README` to `GloveMenu (UI)`, `Route`?**
+  _High betweenness centrality (0.141) - this node is a cross-community bridge._
 - **Should `Hledání cíle a POI` be split into smaller, more focused modules?**
-  _Cohesion score 0.07043650793650794 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06025039123630673 - nodes in this community are weakly interconnected._
 - **Should `Měření náklonu` be split into smaller, more focused modules?**
   _Cohesion score 0.06512890094979647 - nodes in this community are weakly interconnected._
