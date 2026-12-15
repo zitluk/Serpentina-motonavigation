@@ -420,6 +420,11 @@
             android:parentActivityName=".MainActivity"
             android:theme="@style/Theme.Motonavigace.WithActionBar" />
         <activity
+            android:name=".BikeActivity"
+            android:label="@string/bike_screen_title"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.Motonavigace.WithActionBar" />
+        <activity
             android:name=".LeanActivity"
             android:label="@string/lean_title"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
